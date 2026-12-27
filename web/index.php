@@ -17,11 +17,11 @@ setcookie("contador", $contador, time() + 365 * 24 * 60 * 60);
 
 
 // dibuja la plantilla
-inicioCabecera("Relación 9: BD");
+inicioCabecera("Relación 10: Tienda virtual");
 cabecera();
 finCabecera();
 
-inicioCuerpo("Relación 9: BD", $barraUbi);
+inicioCuerpo("Relación 10: Tienda virtual", $barraUbi);
 cuerpo($contador, $acceso);
 finCuerpo();
 

@@ -53,10 +53,10 @@ if(isset($_POST["login"])){
 
 
 //dibuja la plantilla de la vista
-inicioCabecera("Relación 9: BD");
+inicioCabecera("Relación 10: Tienda virtual");
 cabecera();
 finCabecera();
-inicioCuerpo("Relación 9: BD");
+inicioCuerpo("Relación 10: Tienda virtual");
 cuerpo($errores);  //llamo a la vista
 finCuerpo();
 // **********************************************************
