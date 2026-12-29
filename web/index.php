@@ -43,14 +43,10 @@ function cuerpo($contador, $acceso)
     <?php if (!$acceso->hayUsuario()) { ?>
         <a href="/aplicacion/acceso/login.php">Acceso a login</a>
     <?php } else { ?>
-        <a href="/aplicacion/usuarios/index.php">Acceso a usuarios</a>
+        <a href="/aplicacion/categorias/index.php">Acceso a categorías</a>
         <br>
-        <a href="/aplicacion/personalizar/index.php">Acceso a personalizar</a>
 
-        <?php if ($acceso->puedePermiso(1)) { ?>
-            <br>
-            <a href="/aplicacion/personalizar/personalizar.php">Configurar colores</a>
-        <?php } ?>
+
     <?php } ?>
 <?php
 }

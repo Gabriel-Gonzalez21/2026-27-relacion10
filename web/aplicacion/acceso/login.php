@@ -56,7 +56,7 @@ if(isset($_POST["login"])){
 inicioCabecera("Relación 10: Tienda virtual");
 cabecera();
 finCabecera();
-inicioCuerpo("Relación 10: Tienda virtual");
+inicioCuerpo("Relación 10: Tienda virtual", $barraUbi);
 cuerpo($errores);  //llamo a la vista
 finCuerpo();
 // **********************************************************

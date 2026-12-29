@@ -5,9 +5,17 @@ include_once(RUTABASE . "/aplicacion/config/acceso_bd.php");
 
 // CONTROLADOR
 
-if (!$acceso->hayUsuario() || !$acceso->puedePermiso(2)) {
-    paginaError("No tiene permisos para acceder");
-    exit;
+if ($acceso->hayUsuario()) {
+    echo "Usuario: " . $acceso->getNick();
+
+    echo "<br>Permiso 8: ";
+    var_dump($acceso->puedePermiso(8));
+
+    echo "<br>Permiso 9: ";
+    var_dump($acceso->puedePermiso(9));
+
+    echo "<br>Permiso 10: ";
+    var_dump($acceso->puedePermiso(10));
 }
 
 $barraUbi = [

@@ -88,18 +88,71 @@ function inicioCuerpo(string $cabecera, array $barraUbi=[])
                 
 
             <div id="barraMenu">
-                <ul>
+            
                     <!--  -->
                     <?php
                     if (isset($GLOBALS['ubicacion'])) {
                         mostrarBarraUbicacion($GLOBALS['ubicacion']);
                     }
                     ?>
+                
+
+                <ul>
+
+                    <li>
+                        <a href="/index.php">Inicio</a>
+                    </li>
+
+                    <li>
+                        <a href="/aplicacion/productos/index.php">Catálogo</a>
+                    </li>
+
+                    <?php
+                    if ($acceso->hayUsuario()) {
+
+                        //Permiso 8 comprar
+                        if ($acceso->puedePermiso(8)) {
+                    ?>
+                            <li>
+                                <a href="/aplicacion/compras/cesta.php">Mi cesta</a>
+                            </li>
+
+                            <li>
+                                <a href="/aplicacion/compras/misCompras.php">Mis compras</a>
+                            </li>
+                    <?php
+                        }
+
+                        //Permiso 9 administrar productos y categorías
+                        if ($acceso->puedePermiso(9)) {
+                    ?>
+                            <li>
+                                <a href="/aplicacion/productos/gestion.php">Gestionar productos</a>
+                            </li>
+
+                            <li>
+                                <a href="/aplicacion/categorias/index.php">Gestionar categorías</a>
+                            </li>
+                    <?php
+                        }
+
+                        // Permiso 10 administrar usuarios
+                        if ($acceso->puedePermiso(10)) {
+                    ?>
+                            <li>
+                                <a href="/aplicacion/usuarios/index.php">Gestionar usuarios</a>
+                            </li>
+                    <?php
+                        }
+                    }
+                    ?>
+
                 </ul>
                 <!--<a href="../../aplicacion/personalizar/pruebas.php">Pruebas</a>-->
-                 
                 
             </div>
+
+
 
             <div id="barraUbicacion"><?php
                     if ($barraUbi)

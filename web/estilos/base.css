@@ -304,3 +304,18 @@ header {
 }
 
 
+
+
+#barraMenu ul {
+    display: flex;
+    flex-wrap: wrap; /* evita que se desborden si hay muchos permisos */
+    gap: 12px;       /* separación entre enlaces */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#barraMenu ul li a {
+    display: block;
+    text-decoration: none;
+}

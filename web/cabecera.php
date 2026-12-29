@@ -47,23 +47,38 @@ $acceso = new Acceso();
 
 
 
+//COMENTAR ESTO:
+// Rol comprado con permiso 8
+$acl->anadirRole("comprador", [8 => true]);
 
-/*Estas constantes contienen un array de los colores posibles para
-el texto y el fondo*/
+// Rol administrativo con permisos 8 y 9
+$acl->anadirRole("administrativo", [ 8 => true, 9 => true]);
 
-// Colores para el texto
-const COLORESTEXTO = [
-    "black" => "black",
-    "blue" => "blue",
-    "white" => "white",
-    "red" => "red"
-];
+// Rol administrador con permisos 9 y 10
+$acl->anadirRole("administrador", [ 9 => true, 10 => true]);
 
-// Colores para el fondo
-const COLORESFONDO = [
-    "white" => "white",
-    "red" => "red",
-    "green" => "green",
-    "yellow" => "yellow",
-    "pink" => "pink"
-];
+
+//usuario comprador
+$acl->anadirUsuario(
+    "Usuario comprador",
+    "comprador",
+    "comprador123",
+    $acl->getCodRole("comprador")
+);
+
+
+// Usuario administrativo
+$acl->anadirUsuario(
+    "Usuario administrativo",
+    "administrativo",
+    "admin123",
+    $acl->getCodRole("administrativo")
+);
+
+// Usuario administrador
+$acl->anadirUsuario(
+    "Usuario administrador",
+    "administrador",
+    "administrador123",
+    $acl->getCodRole("administrador")
+);
