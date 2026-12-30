@@ -68,12 +68,16 @@ function cuerpo(array $categorias)
                 </td>
 
                 <td>
-                    <?= htmlspecialchars($categoria["descripcion"]) ?>
+                    <?= $categoria["descripcion"] ?>
                 </td>
 
                 <td>
                     <a href="modificarCategoria.php?cod=<?= $categoria['cod_categoria'] ?>">
                         Modificar
+                    </a>
+                    |
+                    <a href="borrarCategoria.php?cod=<?= $categoria['cod_categoria'] ?>">
+                        Borrar
                     </a>
                 </td>
             </tr>

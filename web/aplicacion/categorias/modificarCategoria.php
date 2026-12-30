@@ -1,6 +1,6 @@
 <?php
 include_once(dirname(__FILE__) . "/../../cabecera.php");
-include(RUTABASE . "/aplicacion/config/acceso_bd.php"); //poner esto en cabecera
+include(RUTABASE . "/aplicacion/config/acceso_bd.php"); 
 
 //controlador
 
@@ -99,11 +99,11 @@ function cuerpo(array $categoria, array $errores)
 
         <label for="descripcion">Descripción:</label>
 
-        <input type="text" name="descripcion" id="descripcion" maxlength="100" value="<?= htmlspecialchars($categoria["descripcion"]) ?>">
+        <input type="text" name="descripcion" id="descripcion" maxlength="100" value="<?= $categoria["descripcion"] ?>">
 
         <?php
         if (isset($errores["descripcion"])) {
-            echo htmlspecialchars($errores["descripcion"]);
+            echo $errores["descripcion"];
         }
         ?>
 
