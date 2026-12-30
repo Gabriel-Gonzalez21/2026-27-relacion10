@@ -56,6 +56,7 @@ function cuerpo(array $categorias)
         <tr>
             <th>Código</th>
             <th>Descripción</th>
+            <th>Acciones</th>
         </tr>
 
         <?php
@@ -69,12 +70,21 @@ function cuerpo(array $categorias)
                 <td>
                     <?= htmlspecialchars($categoria["descripcion"]) ?>
                 </td>
+
+                <td>
+                    <a href="modificarCategoria.php?cod=<?= $categoria['cod_categoria'] ?>">
+                        Modificar
+                    </a>
+                </td>
             </tr>
         <?php
         }
         ?>
 
     </table>
+
+
+    <a href="nuevaCategoria.php">Añadir categoría</a>
 
 <?php
 }
